@@ -6,33 +6,33 @@ I'm from Bengaluru, and I build things because I'm curious.
 
 ### Things I've made
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/motioncode.gif" alt="a ball bouncing on film" width="60" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/motioncode.gif" alt="a ball bouncing on film" width="66" align="left" />
 
 **[MotionCode](https://motioncode.live)**<br />Turns an animation you like into code. My first thing that people actually showed up for: **300+ users**, **25+ active** and **17 subs** in the first month. Later I fumbled a bit hard.
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/chalkify.gif" alt="a board that draws by itself" width="60" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/chalkify.gif" alt="a board that draws by itself" width="66" align="left" />
 
 **[Chalkify](https://chalkify.vercel.app)**<br />I built it just for myself, then went "wait, this could be a great product", so here it is. Go hands-free and don't ever think of PPTs again.
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/vercelify.gif" alt="an old laptop doing a deploy" width="60" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/vercelify.gif" alt="an old laptop doing a deploy" width="66" align="left" />
 
 **[Vercelify](https://vercelify.tech)**<br />Fuck Vercel, Railway and Render while my old laptop is just lying there. Put your sites on yours, for free.
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/grindeasy.gif" alt="a stack of tokens on fire" width="60" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/grindeasy.gif" alt="a stack of tokens on fire" width="66" align="left" />
 
 **[grindeasy](https://grindeasy.tech)**<br />Damn, I spend a lot of tokens on random shit. Might as well flex them. You can too, so get on the board.
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/alotbot.gif" alt="three bots talking at once" width="60" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/alotbot.gif" alt="three bots talking at once" width="66" align="left" />
 
 **[Alotbot](https://github.com/shashank03-dev/alotbot)**<br />I wanted all my Grok Bots in one group voice call. So now they are, right on my Mac. Absolute madness.
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/rustcast.gif" alt="a key that launches a rocket" width="60" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/rustcast.gif" alt="a key that launches a rocket" width="66" align="left" />
 
 **[RustCast](https://github.com/shashank03-dev/rustcast)**<br />Linux deserves a damn good launcher. Hit <kbd>Alt</kbd> + <kbd>Space</kbd> and your apps, files, maths and screenshots are just there. My Linux port of [the macOS original](https://github.com/RustCastLabs/rustcast).
 
 ### And finally, [Lanox](https://lanox.vercel.app)
 
-<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/lanox.gif" alt="someone starts typing, then stops" width="90" align="left" />
+<img src="https://raw.githubusercontent.com/shashank03-dev/shashank03-dev/main/assets/lanox.gif" alt="someone starts typing, then stops" width="86" align="left" />
 
 **Man. My fav project ever.**<br />I had a person, long back. I always used to get their point before they even said it. And AI just predicts the next words, right? So ever since then, I wanted to make something out of that.
 
