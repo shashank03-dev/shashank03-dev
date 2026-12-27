@@ -1,0 +1,33 @@
+name: profile views
+
+# Reads the profile view count and redraws it as a burning number.
+# The picture lives alone on the `views` branch, so main stays clean.
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: views
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "pillow>=11" "numpy>=2"
+      - name: Draw and publish
+        run: bash scripts/publish.sh
+      - name: Keep the schedule alive
+        # GitHub pauses schedules in quiet repos after 60 days
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/views.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
